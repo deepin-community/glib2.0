@@ -12,6 +12,12 @@ glib2.0 (2.84.4-3deepin7) unstable; urgency=medium
     authentication line length   Upstream:
     https://github.com/GNOME/glib/commit/2bfc28b06754498836d3f73a20f6cad
     a89dff09d
+  * fix(cve): CVE-2026-139844 (medium) - gdbus: bound received UNIX FDs
+    and reject unnegotiated passing   Upstream:
+    https://github.com/GNOME/glib/commit/ae6cf7da99085885f2e1b45307603d3
+    e67c5aedf,https://github.com/GNOME/glib/commit/06dead71a9344d7de9f93
+    530ad5eebbe7422c23a,https://github.com/GNOME/glib/commit/537bb61b403
+    6207b4065d3c8d37cabe9d1f0b71b
 
  -- deepin-ci-robot <packages@deepin.org>  Thu, 03 Dec 2026 08:35:20 +0800
 
