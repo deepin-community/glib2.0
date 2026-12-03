@@ -46,3 +46,4 @@ CVE-2026-15588.patch
 CVE-2026-16118.patch
 inotify-Don-t-remove-shared-kernel-watch-while-still-in-use.patch
 CVE-2026-140063.patch
+CVE-2026-86469.patch

@@ -4,6 +4,10 @@ glib2.0 (2.84.4-3deepin7) unstable; urgency=medium
     read buffer allocation fails   Upstream:
     https://github.com/GNOME/glib/commit/9e91282a7872ebad91c307b6a049c18
     578d1f112
+  * fix(cve): CVE-2026-86469 (medium) - glocalfileoutputstream: simplify
+    handle_overwrite_open()   Upstream:
+    https://gitlab.gnome.org/GNOME/glib/-
+    /commit/375b6994c7dddbd7e2221c6ea88cd65475236d7f
 
  -- deepin-ci-robot <packages@deepin.org>  Thu, 03 Dec 2026 08:35:20 +0800
 
