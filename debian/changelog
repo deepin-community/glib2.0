@@ -1,3 +1,26 @@
+glib2.0 (2.84.4-3deepin7) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-140063 (medium) - gdbus: Disconnect peers when
+    read buffer allocation fails   Upstream:
+    https://github.com/GNOME/glib/commit/9e91282a7872ebad91c307b6a049c18
+    578d1f112
+  * fix(cve): CVE-2026-86469 (medium) - glocalfileoutputstream: simplify
+    handle_overwrite_open()   Upstream:
+    https://gitlab.gnome.org/GNOME/glib/-
+    /commit/375b6994c7dddbd7e2221c6ea88cd65475236d7f
+  * fix(cve): CVE-2026-140124 (medium) - gdbusauth: bound client
+    authentication line length   Upstream:
+    https://github.com/GNOME/glib/commit/2bfc28b06754498836d3f73a20f6cad
+    a89dff09d
+  * fix(cve): CVE-2026-139844 (medium) - gdbus: bound received UNIX FDs
+    and reject unnegotiated passing   Upstream:
+    https://github.com/GNOME/glib/commit/ae6cf7da99085885f2e1b45307603d3
+    e67c5aedf,https://github.com/GNOME/glib/commit/06dead71a9344d7de9f93
+    530ad5eebbe7422c23a,https://github.com/GNOME/glib/commit/537bb61b403
+    6207b4065d3c8d37cabe9d1f0b71b
+
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 03 Dec 2026 08:35:20 +0800
+
 glib2.0 (2.84.4-3deepin6) unstable; urgency=medium
 
   * Fix inotify backend tearing down a kernel watch that is still in use
