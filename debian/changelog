@@ -8,6 +8,10 @@ glib2.0 (2.84.4-3deepin7) unstable; urgency=medium
     handle_overwrite_open()   Upstream:
     https://gitlab.gnome.org/GNOME/glib/-
     /commit/375b6994c7dddbd7e2221c6ea88cd65475236d7f
+  * fix(cve): CVE-2026-140124 (medium) - gdbusauth: bound client
+    authentication line length   Upstream:
+    https://github.com/GNOME/glib/commit/2bfc28b06754498836d3f73a20f6cad
+    a89dff09d
 
  -- deepin-ci-robot <packages@deepin.org>  Thu, 03 Dec 2026 08:35:20 +0800
 
